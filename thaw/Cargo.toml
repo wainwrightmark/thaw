@@ -31,17 +31,17 @@ web-sys = { version = "0.3.72", features = [
     "NodeFilter",
 ] }
 wasm-bindgen = { workspace = true }
-icondata_core = "0.1.0"
-icondata_ai = "0.0.10"
-uuid = { version = "1.10.0", features = ["v4", "js"] }
-cfg-if = "1.0.0"
-chrono = "0.4.38"
-palette = "0.7.6"
-num-traits = "0.2.19"
-send_wrapper = "0.6"
-slotmap = "1.0"
-getset = "0.1.5"
-pure-rust-locales = "0.8.1"
+icondata_core = ">=0.1.0"
+icondata_ai = ">=0.0.10"
+uuid = { version = ">=1.10.0", features = ["v4", "js"] }
+cfg-if = ">=1.0.0"
+chrono = ">=0.4.38"
+palette = ">=0.7.6"
+num-traits = ">=0.2.19"
+send_wrapper = ">=0.6"
+slotmap = ">=1.0"
+getset = ">=0.1.5"
+pure-rust-locales = ">=0.8.1"
 
 [features]
 csr = ["leptos/csr", "thaw_components/csr", "thaw_utils/csr"]
